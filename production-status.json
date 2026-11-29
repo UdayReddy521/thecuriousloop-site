@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-28T18:25:39Z",
+  "updated_utc": "2026-11-29T15:38:06Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Sanitized snapshot of latest verified producer-state files; not live streaming or evidence of a new public upload.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Recover eligible footage and complete quality review.",
       "public_video_status": "Latest authenticated inventory shows public releases through November 22; regular production remains in asset recovery.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-11-28T18:25:39Z"
+      "last_production_check_utc": "2026-11-29T10:48:20Z"
     },
     {
       "id": "miravana",
@@ -26,7 +26,7 @@
       "next": "Recover original animated scenes, complete storyboards and review the assembled video.",
       "public_video_status": "Latest authenticated inventory shows public releases through November 22; regular production remains in asset recovery.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-11-28T10:55:53Z"
+      "last_production_check_utc": "2026-11-29T11:03:39Z"
     }
   ],
   "pipeline": [
