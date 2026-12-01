@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-11-30T15:31:30Z",
+  "updated_utc": "2026-12-01T03:30:40Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Sanitized snapshot of latest verified producer-state files; not live streaming or evidence of a new public upload.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Recover eligible footage and complete quality review.",
       "public_video_status": "Public releases verified through November 30; regular production remains in asset recovery.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-11-30T12:01:50Z"
+      "last_production_check_utc": "2026-11-30T23:40:19Z"
     },
     {
       "id": "miravana",
