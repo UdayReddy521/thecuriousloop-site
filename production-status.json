@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-07T15:37:43+00:00",
+  "updated_utc": "2026-12-08T03:30:56+00:00",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Prepare the next reviewed episode.",
       "public_video_status": "Latest verified public release: What Saturn’s Rings Look Like Up Close.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-07T11:53:35.446559+00:00"
+      "last_production_check_utc": "2026-12-08T00:00:14.730735+00:00"
     },
     {
       "id": "miravana",
