@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-09T15:16:46Z",
+  "updated_utc": "2026-12-10T07:16:46Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -12,9 +12,9 @@
       "stage_index": 0,
       "summary": "The next episode is awaiting preparation.",
       "next": "Prepare the next reviewed episode.",
-      "public_video_status": "Latest verified public release: Why Scientists Suspect Europa Has an Ocean.",
+      "public_video_status": "Latest verified public release: Why Auroras Glow Green.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-09T15:14:51.328598+00:00"
+      "last_production_check_utc": "2026-12-10T01:05:18.453061+00:00"
     },
     {
       "id": "miravana",
@@ -26,7 +26,7 @@
       "next": "Recover approved animated assets and complete storyboard review.",
       "public_video_status": "Latest verified public release: Can Mira & Dev Rescue the Kite? | Learn the K Sound.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-08T13:43:02.233725+00:00"
+      "last_production_check_utc": "2026-12-09T15:35:18.486991+00:00"
     }
   ],
   "pipeline": [
