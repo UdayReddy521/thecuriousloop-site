@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-10T07:16:46Z",
+  "updated_utc": "2026-12-11T03:16:46Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -22,11 +22,11 @@
       "status": "Production preparation",
       "stage": "Asset recovery",
       "stage_index": 2,
-      "summary": "Reviewed animation assets are being prepared.",
+      "summary": "Animation preparation is awaiting reviewed character assets.",
       "next": "Recover approved animated assets and complete storyboard review.",
       "public_video_status": "Latest verified public release: Can Mira & Dev Rescue the Kite? | Learn the K Sound.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-09T15:35:18.486991+00:00"
+      "last_production_check_utc": "2026-12-10T17:20:53.506363+00:00"
     }
   ],
   "pipeline": [
