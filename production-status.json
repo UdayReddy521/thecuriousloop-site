@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-11T07:16:46Z",
+  "updated_utc": "2026-12-12T03:16:46Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -12,9 +12,9 @@
       "stage_index": 0,
       "summary": "The next episode is awaiting preparation.",
       "next": "Prepare the next reviewed episode.",
-      "public_video_status": "Latest verified public release: Why Auroras Glow Green.",
+      "public_video_status": "Latest verified public release: How One Tiny Shadow Gives Away a Planet.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-11T03:48:50.635252+00:00"
+      "last_production_check_utc": "2026-12-11T18:31:09.453806+00:00"
     },
     {
       "id": "miravana",
@@ -26,7 +26,7 @@
       "next": "Recover approved animated assets and complete storyboard review.",
       "public_video_status": "Latest verified public release: Can Mira & Dev Rescue the Kite? | Learn the K Sound.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-10T17:20:53.506363+00:00"
+      "last_production_check_utc": "2026-12-11T18:43:19.427062+00:00"
     }
   ],
   "pipeline": [
