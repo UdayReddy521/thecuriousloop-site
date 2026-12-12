@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-12T03:16:46Z",
+  "updated_utc": "2026-12-12T07:16:45Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Prepare the next reviewed episode.",
       "public_video_status": "Latest verified public release: How One Tiny Shadow Gives Away a Planet.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-11T18:31:09.453806+00:00"
+      "last_production_check_utc": "2026-12-12T03:42:23.330013+00:00"
     },
     {
       "id": "miravana",
