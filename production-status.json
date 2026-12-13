@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-12T07:16:45Z",
+  "updated_utc": "2026-12-13T03:16:45Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -12,9 +12,9 @@
       "stage_index": 0,
       "summary": "The next episode is awaiting preparation.",
       "next": "Prepare the next reviewed episode.",
-      "public_video_status": "Latest verified public release: How One Tiny Shadow Gives Away a Planet.",
+      "public_video_status": "Latest verified public release: How Astronomers Find Planets They Can’t See.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-12T03:42:23.330013+00:00"
+      "last_production_check_utc": "2026-12-13T02:16:12.075328+00:00"
     },
     {
       "id": "miravana",
@@ -24,9 +24,9 @@
       "stage_index": 2,
       "summary": "Animation preparation is awaiting reviewed character assets.",
       "next": "Recover approved animated assets and complete storyboard review.",
-      "public_video_status": "Latest verified public release: Can Mira & Dev Rescue the Kite? | Learn the K Sound.",
+      "public_video_status": "Latest verified public release: Where Does the Map Lead? | Learn the M Sound.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-11T18:43:19.427062+00:00"
+      "last_production_check_utc": "2026-12-12T17:24:51.737763+00:00"
     }
   ],
   "pipeline": [
