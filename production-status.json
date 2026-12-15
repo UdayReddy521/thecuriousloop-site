@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-14T03:16:45Z",
+  "updated_utc": "2026-12-15T03:16:45Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -12,9 +12,9 @@
       "stage_index": 0,
       "summary": "The next episode is awaiting preparation.",
       "next": "Prepare the next reviewed episode.",
-      "public_video_status": "Latest verified public release: How Astronomers Find Planets They Can’t See.",
+      "public_video_status": "Latest verified public release: Why the Geminids Look Like They Come From One Spot.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-14T02:10:28.145786+00:00"
+      "last_production_check_utc": "2026-12-14T17:50:25.995991+00:00"
     },
     {
       "id": "miravana",
@@ -24,9 +24,9 @@
       "stage_index": 2,
       "summary": "Animation preparation is awaiting reviewed character assets.",
       "next": "Recover approved animated assets and complete storyboard review.",
-      "public_video_status": "Latest verified public release: Where Does the Map Lead? | Learn the M Sound.",
+      "public_video_status": "Latest verified public release: Nut, Nest and Newt | Learn the N Sound.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-13T16:43:17.624699+00:00"
+      "last_production_check_utc": "2026-12-14T18:00:30.204133+00:00"
     }
   ],
   "pipeline": [
