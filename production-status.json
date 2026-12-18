@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-17T11:16:48Z",
+  "updated_utc": "2026-12-18T03:16:50Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -12,9 +12,9 @@
       "stage_index": 0,
       "summary": "The next episode is awaiting preparation.",
       "next": "Prepare the next reviewed episode.",
-      "public_video_status": "Latest verified public release: Why Astronauts See 16 Sunrises a Day.",
+      "public_video_status": "Latest verified public release: What NASA Found at the Sun’s Edge.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-17T08:42:28.634252+00:00"
+      "last_production_check_utc": "2026-12-17T16:54:02.999705+00:00"
     },
     {
       "id": "miravana",
