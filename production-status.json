@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-20T11:16:47Z",
+  "updated_utc": "2026-12-21T03:16:46Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Prepare the next reviewed episode.",
       "public_video_status": "Public releases verified through December 19, 2026.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-20T08:34:13.174892+00:00"
+      "last_production_check_utc": "2026-12-20T15:48:24.953410+00:00"
     },
     {
       "id": "miravana",
