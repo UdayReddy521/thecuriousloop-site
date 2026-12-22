@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-22T03:16:46Z",
+  "updated_utc": "2026-12-22T11:16:56Z",
   "kind": "public_sanitized_production_snapshot",
   "refresh_note": "Dated snapshot of verified public releases and general production progress.",
   "channels": [
@@ -14,7 +14,7 @@
       "next": "Prepare the next reviewed episode.",
       "public_video_status": "Public releases verified through December 19, 2026.",
       "channel_url": "https://www.youtube.com/channel/UCuSK43WMaBRN-ULvEVeSSIw",
-      "last_production_check_utc": "2026-12-21T19:56:18.267490+00:00"
+      "last_production_check_utc": "2026-12-22T09:20:48.496579+00:00"
     },
     {
       "id": "miravana",
@@ -22,11 +22,11 @@
       "status": "Production preparation",
       "stage": "Asset recovery",
       "stage_index": 2,
-      "summary": "Animation preparation is awaiting reviewed character assets.",
+      "summary": "Reviewed animation clips are needed.",
       "next": "Recover approved animated assets and complete storyboard review.",
       "public_video_status": "Public releases verified through December 19, 2026.",
       "channel_url": "https://www.youtube.com/channel/UCpSeEHYHZd1C1oki8TIVPHA",
-      "last_production_check_utc": "2026-12-21T09:46:40.678143+00:00"
+      "last_production_check_utc": "2026-12-22T09:36:39.867143+00:00"
     }
   ],
   "pipeline": [
